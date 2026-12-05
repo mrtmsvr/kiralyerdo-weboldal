@@ -1,0 +1,54 @@
+{
+  "hirek": [
+    {
+      "datum": "2026-11-29",
+      "datum_szoveg": "2026. november 29., vasárnap 16:00",
+      "cim": "Adventi kézműves délután",
+      "leiras": "Advent I. vasárnapján szeretettel várunk minden gyermeket a templomunkba.",
+      "kep": "kepek/advent-kezmuves.jpg",
+      "kep_pozicio": "8%",
+      "link": ""
+    },
+    {
+      "datum": "2026-11-26",
+      "datum_szoveg": "Folyamatban",
+      "cim": "Szeretetdoboz-akció",
+      "leiras": "Ismét gyűjtünk a Magyar Református Szeretetszolgálattal: tartós élelmiszer, tisztálkodószer.",
+      "kep": "kepek/szeretetdoboz.jpg",
+      "kep_pozicio": "18%",
+      "link": ""
+    },
+    {
+      "datum": "2026-11-07",
+      "datum_szoveg": "2026. november 7.",
+      "cim": "Őszi zenés istentisztelet",
+      "leiras": "",
+      "kep": "",
+      "link": ""
+    },
+    {
+      "datum": "2026-10-29",
+      "datum_szoveg": "2026. október 29.",
+      "cim": "Megjelent a Királyerdői Harangszó reformációi száma",
+      "leiras": "",
+      "kep": "",
+      "link": "#harangszo"
+    },
+    {
+      "datum": "2026-10-24",
+      "datum_szoveg": "2026. október 24.",
+      "cim": "Reformációi esték",
+      "leiras": "",
+      "kep": "",
+      "link": ""
+    },
+    {
+      "datum": "2026-06-24",
+      "datum_szoveg": "2026. június 24.",
+      "cim": "Gyüliszülinap – 86 éves a gyülekezet",
+      "leiras": "",
+      "kep": "",
+      "link": ""
+    }
+  ]
+}

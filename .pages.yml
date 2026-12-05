@@ -1,0 +1,23 @@
+# Pages CMS (https://app.pagescms.org) – hírszerkesztő felület
+media:
+  input: kepek
+  output: /kepek
+content:
+  - name: hirek
+    label: Hírek
+    type: file
+    path: hirek.json
+    fields:
+      - name: hirek
+        label: Hírek (a legújabb kerül előre, dátum szerint)
+        type: object
+        list: true
+        fields:
+          - { name: datum, label: Dátum (rendezéshez), type: date, required: true }
+          - { name: datum_szoveg, label: "Kiírt dátum (pl. 2026. december 6., vasárnap 10:00)", type: string }
+          - { name: cim, label: Cím, type: string, required: true }
+          - { name: leiras, label: Rövid leírás (1–2 mondat), type: text }
+          - { name: kep, label: Kép / plakát, type: image }
+          - { name: kep_pozicio, label: "Kép kivágása függőlegesen (0% = teteje, 50% = közepe)", type: string }
+          - { name: link, label: "Link (opcionális – üresen a képet nyitja meg)", type: string }
+          - { name: megjelenik, label: Megjelenik az oldalon, type: boolean, default: true }
