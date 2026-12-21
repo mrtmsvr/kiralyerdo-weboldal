@@ -68,6 +68,25 @@ details summary{cursor:pointer}
 </div>
 </section>
 
+<!-- KARÁCSONYI ÜNNEPI REND (2027. jan. 2-től magától eltűnik) -->
+<section id="karacsony" data-until="2027-01-02" style="max-width: 1160px; margin: 0 auto; padding: 0 24px 72px">
+<div style="background: #1B1813; border: 1px solid #4A3F30; border-radius: 24px; padding: 32px 28px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px">
+<div><span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #D4A764; font-weight: 600">Karácsony · Újév</span>
+<h2 class="ck-h2" style="margin: 6px 0 0; font-family: Lora, serif; font-size: 34px; color: #EDE6D8">Ünnepi istentiszteleti rend</h2></div>
+<span style="font-size: 15px; color: #B3A895">1213 Budapest, Szent István út 194–196.</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px">
+<div style="background: #221E18; border: 1px solid #332D25; border-radius: 18px; padding: 18px 20px; display: flex; gap: 18px; align-items: center"><div style="min-width: 78px; text-align: center"><div style="font-family: Lora, serif; font-size: 22px; font-weight: 700; color: #D4A764">Dec. 24.</div><div style="font-size: 13px; color: #B3A895">csütörtök</div></div><div style="flex: 1; min-width: 0"><div style="font-size: 14px; font-weight: 600; color: #D4A764">15:00</div><div style="font-family: Lora, serif; font-size: 19px; font-weight: 600">Szentesti áhítat</div></div></div>
+<div style="background: #7B2D26; border-radius: 18px; padding: 18px 20px; display: flex; gap: 18px; align-items: center"><div style="min-width: 78px; text-align: center"><div style="font-family: Lora, serif; font-size: 22px; font-weight: 700; color: #F1DCD4">Dec. 25.</div><div style="font-size: 13px; color: #F1DCD4">péntek</div></div><div style="flex: 1; min-width: 0"><div style="font-size: 14px; font-weight: 600; color: #F1DCD4">10:00</div><div style="font-family: Lora, serif; font-size: 19px; font-weight: 600">Ünnepi istentisztelet</div><div style="font-size: 14px; color: #F1DCD4">úrvacsoraosztással</div></div></div>
+<div style="background: #221E18; border: 1px solid #332D25; border-radius: 18px; padding: 18px 20px; display: flex; gap: 18px; align-items: center"><div style="min-width: 78px; text-align: center"><div style="font-family: Lora, serif; font-size: 22px; font-weight: 700; color: #D4A764">Dec. 26.</div><div style="font-size: 13px; color: #B3A895">szombat</div></div><div style="flex: 1; min-width: 0"><div style="font-size: 14px; font-weight: 600; color: #D4A764">10:00</div><div style="font-family: Lora, serif; font-size: 19px; font-weight: 600">Ünnepi istentisztelet</div></div></div>
+<div style="background: #221E18; border: 1px solid #332D25; border-radius: 18px; padding: 18px 20px; display: flex; gap: 18px; align-items: center"><div style="min-width: 78px; text-align: center"><div style="font-family: Lora, serif; font-size: 22px; font-weight: 700; color: #D4A764">Dec. 31.</div><div style="font-size: 13px; color: #B3A895">csütörtök</div></div><div style="flex: 1; min-width: 0"><div style="font-size: 14px; font-weight: 600; color: #D4A764">15:00</div><div style="font-family: Lora, serif; font-size: 19px; font-weight: 600">Óévi hálaadó istentisztelet</div></div></div>
+<div style="background: #221E18; border: 1px solid #332D25; border-radius: 18px; padding: 18px 20px; display: flex; gap: 18px; align-items: center"><div style="min-width: 78px; text-align: center"><div style="font-family: Lora, serif; font-size: 22px; font-weight: 700; color: #D4A764">Jan. 1.</div><div style="font-size: 13px; color: #B3A895">péntek</div></div><div style="flex: 1; min-width: 0"><div style="font-size: 14px; font-weight: 600; color: #D4A764">10:00</div><div style="font-family: Lora, serif; font-size: 19px; font-weight: 600">Újévköszöntő, áldáskérő istentisztelet</div></div></div>
+</div>
+<p style="margin: 0; font-family: Lora, serif; font-style: italic; font-size: 20px; color: #D4A764; text-align: center">Áldott ünnepeket kívánva várunk mindenkit szeretettel!</p>
+</div>
+</section>
+
 <!-- HÍREK -->
 <section id="hirek" style="background: #1B1813; border-top: 1px solid #332D25; border-bottom: 1px solid #332D25">
 <div style="max-width: 1160px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 32px">
@@ -250,6 +269,8 @@ function draw(n){L.innerHTML=all.slice(0,n).map(card).join('');B.hidden=all.leng
 fetch('hirek.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
 all=(d.hirek||[]).filter(function(h){return h.cim&&h.megjelenik!==false;}).sort(function(a,b){return (b.datum||'').localeCompare(a.datum||'');});draw(N);
 B.onclick=function(){N+=8;draw(N);};}).catch(function(){L.innerHTML='<p style="color:#B3A895">A hírek most nem tölthetők be.</p>';});})();
+
+(function(){document.querySelectorAll('[data-until]').forEach(function(e){if(new Date()>=new Date(e.getAttribute('data-until')+'T00:00:00'))e.remove();});})();
 </script>
 </body>
 </html>
