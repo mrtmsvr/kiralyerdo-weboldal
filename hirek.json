@@ -1,6 +1,16 @@
 {
   "hirek": [
     {
+      "datum": "2026-12-28",
+      "datum_szoveg": "2026. december 28., hétfő 10:00",
+      "cim": "Teszt hír",
+      "leiras": "december 28., 10:00",
+      "kep": "kepek/20261222-104433.jpg",
+      "kep_pozicio": "10%",
+      "link": "",
+      "megjelenik": true
+    },
+    {
       "datum": "2026-12-21",
       "datum_szoveg": "December 24. – január 1.",
       "cim": "Karácsonyi ünnepi istentiszteleti rend",
