@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-label="Királyerdői Harangszó">
+  <g fill="none" stroke="#D4A764" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 33a6 6 0 0 1 12 0"/>
+    <path d="M60 33c-12 2-17 14-17 30v16c0 5-3 8-7 11h48c-4-3-7-6-7-11V63c0-16-5-28-17-30z"/>
+    <path d="M47 76h26" opacity=".55"/>
+    <circle cx="60" cy="97" r="4.5"/>
+    <path d="M26 52c-5 9-5 21 0 30M17 46c-8 13-8 29 0 42M94 52c5 9 5 21 0 30M103 46c8 13 8 29 0 42" opacity=".6"/>
+  </g>
+  <line x1="128" y1="22" x2="128" y2="98" stroke="#4A3F30" stroke-width="1.5"/>
+  <text x="146" y="48" fill="#D4A764" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2">KIRÁLYERDŐI</text>
+  <text x="144" y="88" fill="#EDE6D8" font-family="Lora, Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">Harangszó</text>
+</svg>

@@ -196,7 +196,7 @@ details summary{cursor:pointer}
 <div style="max-width: 1160px; margin: 0 auto; padding: 72px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
 <div style="background: #221E18; border: 1px solid #332D25; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
 <span style="font-size: 13px; color: #D4A764; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">Újságunk</span>
-<h3 style="margin: 0; font-family: Lora, serif; font-size: 24px">Királyerdői Harangszó</h3>
+<h3 style="margin: 0"><img src="kepek/harangszo-logo.svg" alt="Királyerdői Harangszó" style="width: 100%; max-width: 300px; height: auto; display: block"></h3>
 <p id="harangszo-szam" style="margin: 0; color: #B3A895">Legfrissebb szám: XVII. évfolyam 5. szám – 2026, karácsony (PDF).</p>
 <a id="harangszo-link" href="https://csepke.reformatus.hu/wp-content/uploads/ujsag/2026_12_karacsonyw.pdf" target="_blank" rel="noopener" style="margin-top: auto; align-self: flex-start; background: #7B2D26; color: #FBF8F2; text-decoration: none; font-weight: 600; padding: 11px 20px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Olvasom</a>
 </div>
@@ -259,11 +259,21 @@ bg.addEventListener('click',function(){mn.hidden=!mn.hidden;bg.setAttribute('ari
 document.querySelectorAll('[data-close]').forEach(function(a){a.addEventListener('click',function(){mn.hidden=true;bg.setAttribute('aria-expanded','false');});});
 
 (function(){var L=document.getElementById('hirek-lista'),B=document.getElementById('hirek-tobb'),N=4,all=[];
-var IC='<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#D4A764" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"></path><path d="M10 21h4"></path><path d="M12 3v2"></path></svg>';
+var I0='<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#D4A764" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+var ICONS={harang:'<svg style="width: 82%; max-width: 300px; height: auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-label="Királyerdői Harangszó">   <g fill="none" stroke="#D4A764" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">     <path d="M54 33a6 6 0 0 1 12 0"/>     <path d="M60 33c-12 2-17 14-17 30v16c0 5-3 8-7 11h48c-4-3-7-6-7-11V63c0-16-5-28-17-30z"/>     <path d="M47 76h26" opacity=".55"/>     <circle cx="60" cy="97" r="4.5"/>     <path d="M26 52c-5 9-5 21 0 30M17 46c-8 13-8 29 0 42M94 52c5 9 5 21 0 30M103 46c8 13 8 29 0 42" opacity=".6"/>   </g>   <line x1="128" y1="22" x2="128" y2="98" stroke="#4A3F30" stroke-width="1.5"/>   <text x="146" y="48" fill="#D4A764" font-family="Inter, "Segoe UI", Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2">KIRÁLYERDŐI</text>   <text x="144" y="88" fill="#EDE6D8" font-family="Lora, Georgia, "Times New Roman", serif" font-size="38" font-weight="700">Harangszó</text> </svg>',
+zene:I0+'<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+gyertya:I0+'<path d="M12 2c1.5 2 2 3.2 0 5-2-1.8-1.5-3 0-5z"/><rect x="9" y="9" width="6" height="12" rx="1"/><path d="M6 21h12"/></svg>',
+gyerek:I0+'<circle cx="12" cy="6" r="2.5"/><path d="M12 9v7M8 12h8M9 21l3-5 3 5"/></svg>',
+biblia:I0+'<path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z"/><path d="M20 4h-5a3 3 0 0 0-3 3"/><path d="M20 4v14h-6"/></svg>',
+alap:'<img src="galamb.svg" alt="" style="height: 70px; opacity: .9">'};
+function icon(h){var t=((h.cim||'')+' '+(h.leiras||'')).toLowerCase();
+if(/harangsz/.test(t))return ICONS.harang;if(/zenés|zenei|koncert|kórus|orgona/.test(t))return ICONS.zene;
+if(/karácsony|advent|ünnep|szentest|óév|újév|húsvét|pünkösd/.test(t))return ICONS.gyertya;
+if(/gyerek|gyermek|ifjús|cserkész|tábor/.test(t))return ICONS.gyerek;if(/biblia|igehirdet|reformáci|úrvacsor/.test(t))return ICONS.biblia;return ICONS.alap;}
 function esc(t){return String(t||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-function card(h){var href=h.link||h.kep||'#hirek',ext=/^https?:/.test(href)||!!h.kep;
+function card(h){var href=h.link||h.kep||'#hirek',ext=/^https?:/.test(href)||/\.pdf$/i.test(href)||!!h.kep;
 return '<a href="'+esc(href)+'"'+(ext?' target="_blank" rel="noopener"':'')+' style="background: #221E18; border: 1px solid #332D25; border-radius: 18px; overflow: hidden; color: #EDE6D8; text-decoration: none; display: flex; flex-direction: column">'+
-(h.kep?'<div style="height: 140px; background: #F4F1EA; overflow: hidden"><img src="'+esc(h.kep)+'" alt="'+esc(h.cim)+'" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center '+(h.kep_pozicio||'10%')+'; display: block"></div>':'<div style="height: 140px; background: #2B261F; display: flex; align-items: center; justify-content: center">'+IC+'</div>')+
+(h.kep?'<div style="height: 140px; background: #F4F1EA; overflow: hidden"><img src="'+esc(h.kep)+'" alt="'+esc(h.cim)+'" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center '+(h.kep_pozicio||'10%')+'; display: block"></div>':'<div style="height: 140px; background: #2B261F; display: flex; align-items: center; justify-content: center">'+icon(h)+'</div>')+
 '<div style="padding: 18px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; color: #D4A764; font-weight: 600">'+esc(h.datum_szoveg||h.datum)+'</span><span style="font-family: Lora, serif; font-size: 19px; font-weight: 600">'+esc(h.cim)+'</span>'+(h.leiras?'<span style="font-size: 14px; color: #B3A895">'+esc(h.leiras)+'</span>':'')+'</div></a>';}
 function draw(n){L.innerHTML=all.slice(0,n).map(card).join('');B.hidden=all.length<=n;}
 fetch('hirek.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
