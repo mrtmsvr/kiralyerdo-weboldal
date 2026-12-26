@@ -17,38 +17,47 @@
 @page{size:A4;margin:0}
 *{box-sizing:border-box}
 html,body{margin:0;background:#888}
-.lap{width:794px;height:1123px;margin:0 auto;background:#FBF8F2;color:#2A2520;font:400 17px/1.55 Inter,sans-serif;display:flex;flex-direction:column;overflow:hidden;position:relative}
-.fej{background:#7B2D26;color:#FBF8F2;padding:46px 60px 40px;position:relative}
-.fej::after{content:"";position:absolute;left:60px;right:60px;bottom:0;height:4px;background:#D4A764}
-.kat{font:600 14px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#F1DCC0}
-.cim{font:700 60px/1.08 Lora,serif;margin:14px 0 0}
-.alcim{font:400 italic 21px/1.45 Lora,serif;color:#F1DCD4;margin:16px 0 0;max-width:640px}
-.test{flex:1;min-height:0;padding:30px 60px 0;display:flex;flex-direction:column;gap:18px}
-.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.info>div{background:#F1EADD;border-radius:14px;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
-.info svg{flex:none;margin-top:3px}
-.info b{display:block;font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7B2D26}
-.info span{font:700 19px/1.3 Lora,serif}
-.leiras{margin:0;font-size:18px}
-.listak{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
-.lista h3{margin:0 0 10px;font:700 21px Lora,serif;color:#7B2D26}
-.lista ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:7px}
-.lista li{background:#fff;border:1px solid #E4D9C6;border-radius:999px;padding:5px 13px;font-size:15px}
-.kiem{border-left:4px solid #D4A764;background:#F6EFE2;padding:13px 18px;border-radius:0 12px 12px 0;font-size:16.5px}
-.kep{border-radius:16px;overflow:hidden;max-height:330px}
-.kep img{width:100%;height:100%;object-fit:cover;display:block}
-.zaro{margin:auto 0 0;text-align:center;font:400 italic 26px/1.3 Lora,serif;color:#7B2D26;padding:6px 0 22px}
-.lab{background:#2A2520;color:#EDE6D8;padding:20px 60px;display:flex;align-items:center;gap:18px;font-size:14px}
-.lab img{height:46px}
-.lab b{font:700 16px Lora,serif;display:block;color:#FBF8F2}
-.lab .web{margin-left:auto;color:#D4A764;font-weight:600}
+.lap{width:794px;height:1123px;margin:0 auto;background:#FBF8F2;color:#2A2520;font:400 16px/1.5 Inter,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+.fej{background:#7B2D26;color:#FBF8F2;padding:46px 56px 78px;display:flex;gap:28px;align-items:center}
+.fej .sz{flex:1;min-width:0}
+.kat{font:600 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#F1DCC0}
+.cim{font:700 58px/1.05 Lora,serif;margin:12px 0 0}
+.alcim{font:400 italic 20px/1.4 Lora,serif;color:#F1DCD4;margin:14px 0 0}
+.hero{flex:none;width:128px;height:128px;border-radius:50%;border:3px solid #D4A764;display:flex;align-items:center;justify-content:center;background:#6A251F}
+.test{flex:1;min-height:0;padding:0 56px;display:flex;flex-direction:column;gap:20px}
+.tenyek{display:flex;gap:14px;margin-top:-44px}
+.tenyek>div{flex:1;background:#fff;border-radius:16px;padding:16px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 6px 18px rgba(60,30,20,.14)}
+.tenyek b{display:block;font:600 11.5px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9A6B2E}
+.tenyek span{font:700 17px/1.25 Lora,serif}
+h2{margin:0;font:700 22px Lora,serif;color:#7B2D26}
+.lepesek{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lepes{display:flex;gap:12px;align-items:flex-start}
+.lepes i{flex:none;width:34px;height:34px;border-radius:50%;background:#D4A764;color:#2A2520;font:700 17px/34px Lora,serif;text-align:center;font-style:normal}
+.lepes b{display:block;font:700 17px/1.3 Lora,serif}
+.lepes span{font-size:14.5px;color:#5A5045}
+.igen{background:#fff;border:1px solid #E4D9C6;border-radius:18px;padding:20px 22px;display:grid;grid-template-columns:1.6fr 1fr;gap:24px}
+.igen h3{margin:0 0 8px;font:600 13px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#9A6B2E}
+.igen ul,.nem ul{margin:0;padding:0;list-style:none;column-gap:14px}.igen ul.k2{columns:2}
+.igen li,.nem li{break-inside:avoid;padding:3px 0 3px 26px;position:relative;font-size:15.5px}
+.igen li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:#7B2D26 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23FBF8F2' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.also{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.nem{background:#F1EADD;border-radius:16px;padding:16px 20px}
+.nem ul{columns:1}
+.nem li::before{content:"✕";position:absolute;left:2px;top:2px;color:#7B2D26;font-weight:600}
+.tipp{background:#F6EFE2;border-left:4px solid #D4A764;border-radius:0 16px 16px 0;padding:16px 20px;font-size:15px}
+.tipp b{display:block;font:700 17px Lora,serif;margin-bottom:2px}
+.zaro{margin:auto 0 0;text-align:center;font:400 italic 26px/1.3 Lora,serif;color:#7B2D26;padding:4px 0 18px}
+.lab{background:#2A2520;color:#EDE6D8;padding:16px 56px;display:flex;align-items:center;gap:16px;font-size:13.5px}
+.lab .g{height:44px}
+.lab b{font:700 15.5px Lora,serif;display:block;color:#FBF8F2}
+.lab .qr{margin-left:auto;white-space:nowrap;display:flex;align-items:center;gap:12px;text-align:right;color:#D4A764;font-weight:600}
+.lab .qr img{width:62px;height:62px;background:#fff;padding:5px;border-radius:6px}
 @media print{html,body{background:none}.lap{margin:0}}
 </style>
 </head>
 <body>
 <div class="lap" id="lap"></div>
 <script>
-// Adatok: ?adat=valami.json  (vagy window.PLAKAT)
 const IKON = {
   naptar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
   ora: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
@@ -56,22 +65,27 @@ const IKON = {
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
   sziv: '<path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/>',
   doboz: '<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
+  suly: '<path d="M6 9h12l2 11H4z"/><circle cx="12" cy="6" r="2.5"/>',
+  gyertya: '<path d="M12 2c1.5 2 2 3.2 0 5-2-1.8-1.5-3 0-5z"/><rect x="9" y="9" width="6" height="12" rx="1"/><path d="M6 21h12"/>',
+  zene: '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+  gyerek: '<circle cx="12" cy="6" r="2.5"/><path d="M12 9v7M8 12h8M9 21l3-5 3 5"/>',
+  biblia: '<path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z"/><path d="M20 4h-5a3 3 0 0 0-3 3"/><path d="M20 4v14h-6"/>',
 };
 const e = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const ik = (n) => `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7B2D26" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${IKON[n] || IKON.info}</svg>`;
+const ik = (n, sz = 26, c = "#7B2D26", w = 1.7) => `<svg width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${IKON[n] || IKON.info}</svg>`;
 function render(p) {
-  const lista = (t, l) => l?.length ? `<div class="lista"><h3>${e(t)}</h3><ul>${l.map((x) => `<li>${e(x)}</li>`).join("")}</ul></div>` : "";
+  const L = (a) => (a || []).map((x) => `<li>${e(x)}</li>`).join("");
   document.getElementById("lap").innerHTML = `
-  <div class="fej">${p.kategoria ? `<div class="kat">${e(p.kategoria)}</div>` : ""}<h1 class="cim">${e(p.cim)}</h1>${p.alcim ? `<p class="alcim">${e(p.alcim)}</p>` : ""}</div>
+  <div class="fej"><div class="sz">${p.kategoria ? `<div class="kat">${e(p.kategoria)}</div>` : ""}<h1 class="cim">${e(p.cim)}</h1>${p.alcim ? `<p class="alcim">${e(p.alcim)}</p>` : ""}</div>${p.ikon ? `<div class="hero">${ik(p.ikon, 64, "#D4A764", 1.4)}</div>` : ""}</div>
   <div class="test">
-    ${p.info?.length ? `<div class="info">${p.info.map((i) => `<div>${ik(i.ikon)}<div><b>${e(i.cim)}</b><span>${e(i.szoveg)}</span></div></div>`).join("")}</div>` : ""}
-    ${p.kep ? `<div class="kep"><img src="${e(p.kep)}" alt=""></div>` : ""}
-    ${p.leiras ? `<p class="leiras">${e(p.leiras)}</p>` : ""}
-    ${p.lista || p.lista2 ? `<div class="listak">${lista(p.lista_cim, p.lista)}${lista(p.lista2_cim, p.lista2)}</div>` : ""}
-    ${(p.kiemeles || []).concat ? [].concat(p.kiemeles || []).map((k) => `<div class="kiem">${e(k)}</div>`).join("") : ""}
+    ${p.tenyek?.length ? `<div class="tenyek">${p.tenyek.map((t) => `<div>${ik(t.ikon, 30)}<div><b>${e(t.cim)}</b><span>${e(t.szoveg)}</span></div></div>`).join("")}</div>` : `<div style="height:24px"></div>`}
+    ${p.lepesek?.length ? `<h2>${e(p.lepesek_cim || "Hogyan?")}</h2><div class="lepesek">${p.lepesek.map((l, i) => `<div class="lepes"><i>${i + 1}</i><div><b>${e(l.cim)}</b><span>${e(l.szoveg)}</span></div></div>`).join("")}</div>` : ""}
+    ${p.leiras ? `<p style="margin:0;font-size:17px">${e(p.leiras)}</p>` : ""}
+    ${p.igen?.length ? `<h2>${e(p.igen_cim || "Mit hozhatsz?")}</h2><div class="igen">${p.igen.map((g) => `<div><h3>${e(g.csoport)}</h3><ul class="${(g.elemek||[]).length > 5 ? "k2" : ""}">${L(g.elemek)}</ul></div>`).join("")}</div>` : ""}
+    ${p.nem?.length || p.tipp ? `<div class="also">${p.nem?.length ? `<div class="nem"><h2 style="font-size:18px;margin-bottom:6px">${e(p.nem_cim || "Kérjük, ne")}</h2><ul>${L(p.nem)}</ul></div>` : ""}${p.tipp ? `<div class="tipp"><b>${e(p.tipp.cim || "Tipp")}</b>${e(p.tipp.szoveg || p.tipp)}</div>` : ""}</div>` : ""}
     ${p.zaro ? `<p class="zaro">${e(p.zaro)}</p>` : ""}
   </div>
-  <div class="lab"><img src="../galamb.svg" alt=""><div><b>Budapest-Csepel-Királyerdői Református Egyházközség</b>1213 Budapest, Szent István út 194–196.</div><div class="web">csepkeref.hu</div></div>`;
+  <div class="lab"><img class="g" src="../galamb.svg" alt=""><div><b>Budapest-Csepel-Királyerdői Református Egyházközség</b>1213 Budapest, Szent István út 194–196.</div><div class="qr"><div>Hírek, alkalmak:<br>csepkeref.hu</div><img src="qr-csepkeref.svg" alt=""></div></div>`;
   document.title = p.cim + " – plakát";
 }
 (async () => {
@@ -79,6 +93,7 @@ function render(p) {
   const p = window.PLAKAT || (q ? await fetch(q).then((r) => r.json()) : null);
   if (p) render(p);
   await document.fonts.ready;
+  await Promise.all([...document.images].map((i) => i.complete ? 0 : new Promise((r) => { i.onload = i.onerror = r; })));
   const t = document.querySelector('.test'); document.body.dataset.tul = t && t.scrollHeight > t.clientHeight + 1 ? '1' : '0';
   document.body.dataset.kesz = "1";
 })();

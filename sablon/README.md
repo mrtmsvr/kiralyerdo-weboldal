@@ -1,9 +1,20 @@
 # Plakát-sablon (A4, csepkeref.hu stílus)
 
-1. Másold le az `adatok/szeretetdoboz.json`-t új névvel, írd át a mezőket:
-   - `kategoria`, `cim`, `alcim` – a bordó fejléc (ez látszik a hírkártyán is)
-   - `info` – 1–3 doboz: `ikon` = naptar | ora | hely | info | sziv | doboz
-   - `leiras`, `lista_cim`/`lista`, `lista2_cim`/`lista2`, `kiemeles` (lista), `kep` (opcionális), `zaro`
-2. Renderelés a repó gyökeréből: `python3 sablon/render.py sablon/adatok/UJ.json`
-   → `kepek/UJ.jpg` (web) + `kepek/UJ.pdf` (nyomtatás). Ha nem fér ki, figyelmeztet.
-3. Hír: `hirek.json`-ban `kep: kepek/UJ.jpg`, `kep_pozicio: 0%`, `link: kepek/UJ.pdf`.
+Felépítés (fentről lefelé): bordó fejléc (kategória, cím, alcím, nagy ikon) → 2–3 „tény”-kártya
+(hol/mikor/mennyi) → számozott lépések → „Mit hozhatsz?” pipás lista → „Kérjük, ne” + tipp → záró mondat →
+lábléc (galamb, cím, QR-kód a csepkeref.hu-ra).
+
+Mezők (`adatok/*.json`, minta: `szeretetdoboz.json`) – minden opcionális a `cim`-en kívül:
+- `kategoria`, `cim`, `alcim`, `ikon`
+- `tenyek`: [{ikon, cim, szoveg}] (max 3)
+- `lepesek_cim`, `lepesek`: [{cim, szoveg}] (3 ideális)
+- `leiras` (rövid bekezdés, ha kell)
+- `igen_cim`, `igen`: [{csoport, elemek: []}] (5 elem fölött 2 hasáb)
+- `nem_cim`, `nem`: []
+- `tipp`: {cim, szoveg}
+- `zaro`
+
+Ikonok: naptar, ora, hely, info, sziv, doboz, suly, gyertya, zene, gyerek, biblia
+
+Renderelés (repó gyökeréből): `python3 sablon/render.py sablon/adatok/X.json` → `kepek/X.jpg` + `kepek/X.pdf`
+(figyelmeztet, ha nem fér ki). Hír: `kep: kepek/X.jpg`, `kep_pozicio: 0%`, `link: kepek/X.pdf`.

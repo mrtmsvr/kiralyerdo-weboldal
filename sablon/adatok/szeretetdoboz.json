@@ -1,19 +1,26 @@
 {
-  "kategoria": "Adománygyűjtés · Magyar Református Szeretetszolgálat",
-  "cim": "Szeretetdoboz-akció",
-  "alcim": "Ismét részt veszünk a Szeretetszolgálat akciójában – egy doboznyi szeretettel segíthetünk a rászorulóknak.",
-  "info": [
-    {"ikon": "hely", "cim": "Hova hozd?", "szoveg": "A templomunkba"},
-    {"ikon": "doboz", "cim": "A doboz", "szoveg": "Újrahasznosítható, legfeljebb 15 kg"}
+  "kategoria": "Magyar Református Szeretetszolgálat",
+  "cim": "Szeretetdoboz",
+  "alcim": "Egy doboznyi szeretettel segíthetünk a rászorulóknak – ismét gyűjtünk!",
+  "ikon": "doboz",
+  "tenyek": [
+    {"ikon": "hely", "cim": "Hova?", "szoveg": "Templomunkba"},
+    {"ikon": "suly", "cim": "Mennyit?", "szoveg": "Max. 15 kg"},
+    {"ikon": "info", "cim": "Szavatosság", "szoveg": "Min. fél év"}
   ],
-  "leiras": "A Szeretetdoboz környezetbarát, többször felhasználható adománydoboz: ragasztószalag nélkül is záródik. Miután az adomány célba ért, a dobozt más újra megtöltheti.",
-  "lista_cim": "Tartós élelmiszer (min. fél év szavatosság)",
-  "lista": ["cukor", "olaj", "konzerv", "liszt", "rizs", "száraz tészta", "kakaó", "tea", "fűszerek", "keksz", "édesség", "ketchup", "mustár", "majonéz"],
-  "lista2_cim": "Tisztálkodó- és tisztítószer",
-  "lista2": ["mosószer", "öblítő", "fogkrém", "sampon", "tusfürdő", "gyermek- és felnőttpelenka"],
-  "kiemeles": [
-    "Külön köszönjük, ha az ételintoleranciával élőkre is gondolsz: cukor- vagy gluténmentes termék, édesítőszer, cukormentes keksz, gluténmentes tészta.",
-    "Kérjük, házi készítésű ételt (lekvár, méz, szörp) ne tegyél a dobozba, a tisztálkodószereket pedig külön zacskóba csomagold."
+  "lepesek_cim": "Így segíthetsz",
+  "lepesek": [
+    {"cim": "Gyűjts", "szoveg": "tartós élelmiszert és tisztálkodószert"},
+    {"cim": "Csomagold", "szoveg": "a tisztálkodószert külön zacskóba"},
+    {"cim": "Hozd el", "szoveg": "a templomba – mi eljuttatjuk"}
   ],
+  "igen_cim": "Mit tehetsz a dobozba?",
+  "igen": [
+    {"csoport": "Tartós élelmiszer", "elemek": ["cukor, liszt, rizs", "olaj", "konzerv", "száraz tészta", "kakaó, tea", "fűszerek", "keksz, édesség", "ketchup, mustár, majonéz"]},
+    {"csoport": "Tisztálkodás, tisztítás", "elemek": ["mosószer, öblítő", "fogkrém", "sampon, tusfürdő", "gyermek- és felnőttpelenka"]}
+  ],
+  "nem_cim": "Kérjük, ne tegyél bele",
+  "nem": ["házi készítésű lekvárt", "házi mézet", "házi szörpöt"],
+  "tipp": {"cim": "Gondolj rájuk is!", "szoveg": "Cukor- vagy gluténmentes termékkel (édesítőszer, cukormentes keksz, gluténmentes tészta) az ételintoleranciával élőknek segítesz."},
   "zaro": "Köszönjük, hogy segítesz!"
 }
