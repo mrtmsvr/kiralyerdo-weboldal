@@ -1,0 +1,19 @@
+{
+  "kategoria": "Adománygyűjtés · Magyar Református Szeretetszolgálat",
+  "cim": "Szeretetdoboz-akció",
+  "alcim": "Ismét részt veszünk a Szeretetszolgálat akciójában – egy doboznyi szeretettel segíthetünk a rászorulóknak.",
+  "info": [
+    {"ikon": "hely", "cim": "Hova hozd?", "szoveg": "A templomunkba"},
+    {"ikon": "doboz", "cim": "A doboz", "szoveg": "Újrahasznosítható, legfeljebb 15 kg"}
+  ],
+  "leiras": "A Szeretetdoboz környezetbarát, többször felhasználható adománydoboz: ragasztószalag nélkül is záródik. Miután az adomány célba ért, a dobozt más újra megtöltheti.",
+  "lista_cim": "Tartós élelmiszer (min. fél év szavatosság)",
+  "lista": ["cukor", "olaj", "konzerv", "liszt", "rizs", "száraz tészta", "kakaó", "tea", "fűszerek", "keksz", "édesség", "ketchup", "mustár", "majonéz"],
+  "lista2_cim": "Tisztálkodó- és tisztítószer",
+  "lista2": ["mosószer", "öblítő", "fogkrém", "sampon", "tusfürdő", "gyermek- és felnőttpelenka"],
+  "kiemeles": [
+    "Külön köszönjük, ha az ételintoleranciával élőkre is gondolsz: cukor- vagy gluténmentes termék, édesítőszer, cukormentes keksz, gluténmentes tészta.",
+    "Kérjük, házi készítésű ételt (lekvár, méz, szörp) ne tegyél a dobozba, a tisztálkodószereket pedig külön zacskóba csomagold."
+  ],
+  "zaro": "Köszönjük, hogy segítesz!"
+}
