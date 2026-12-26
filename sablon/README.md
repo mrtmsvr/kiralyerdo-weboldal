@@ -13,6 +13,7 @@ Mezők (`adatok/*.json`, minta: `szeretetdoboz.json`) – minden opcionális a `
 - `nem_cim`, `nem`: []
 - `tipp`: {cim, szoveg}
 - `zaro`
+- `tema`: alapból sötét (az oldal stílusa); `"vilagos"` = világos háttér (tintatakarékos nyomtatáshoz)
 
 Ikonok: naptar, ora, hely, info, sziv, doboz, suly, gyertya, zene, gyerek, biblia
 

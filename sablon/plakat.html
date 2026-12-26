@@ -52,6 +52,24 @@ h2{margin:0;font:700 22px Lora,serif;color:#7B2D26}
 .lab b{font:700 15.5px Lora,serif;display:block;color:#FBF8F2}
 .lab .qr{margin-left:auto;white-space:nowrap;display:flex;align-items:center;gap:12px;text-align:right;color:#D4A764;font-weight:600}
 .lab .qr img{width:62px;height:62px;background:#fff;padding:5px;border-radius:6px}
+
+/* Sötét téma (alapértelmezett) – világos: "tema": "vilagos" */
+.lap.sotet{background:#15130F;color:#EDE6D8}
+.sotet .fej{background:#221E18;border-bottom:1px solid #332D25}
+.sotet .kat{color:#D4A764}
+.sotet .alcim{color:#B3A895}
+.sotet .hero{background:#2B261F}
+.sotet .tenyek>div{background:#2B261F;border:1px solid #3A3329;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.sotet .tenyek b,.sotet .igen h3{color:#D4A764}
+.sotet h2{color:#E8C98E}
+.sotet .lepes span{color:#B3A895}
+.sotet .igen{background:#221E18;border-color:#332D25}
+.sotet .nem{background:#221E18}
+.sotet .nem li::before{color:#D4A764}
+.sotet .igen li::before{background-color:#B8893F}
+.sotet .tipp{background:#221E18}
+.sotet .zaro{color:#D4A764}
+.sotet .lab{background:#0E0C09;border-top:1px solid #332D25}
 @media print{html,body{background:none}.lap{margin:0}}
 </style>
 </head>
@@ -74,11 +92,12 @@ const IKON = {
 const e = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const ik = (n, sz = 26, c = "#7B2D26", w = 1.7) => `<svg width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${IKON[n] || IKON.info}</svg>`;
 function render(p) {
+  document.getElementById("lap").className = "lap" + (p.tema === "vilagos" ? "" : " sotet");
   const L = (a) => (a || []).map((x) => `<li>${e(x)}</li>`).join("");
   document.getElementById("lap").innerHTML = `
   <div class="fej"><div class="sz">${p.kategoria ? `<div class="kat">${e(p.kategoria)}</div>` : ""}<h1 class="cim">${e(p.cim)}</h1>${p.alcim ? `<p class="alcim">${e(p.alcim)}</p>` : ""}</div>${p.ikon ? `<div class="hero">${ik(p.ikon, 64, "#D4A764", 1.4)}</div>` : ""}</div>
   <div class="test">
-    ${p.tenyek?.length ? `<div class="tenyek">${p.tenyek.map((t) => `<div>${ik(t.ikon, 30)}<div><b>${e(t.cim)}</b><span>${e(t.szoveg)}</span></div></div>`).join("")}</div>` : `<div style="height:24px"></div>`}
+    ${p.tenyek?.length ? `<div class="tenyek">${p.tenyek.map((t) => `<div>${ik(t.ikon, 30, p.tema === "vilagos" ? "#7B2D26" : "#D4A764")}<div><b>${e(t.cim)}</b><span>${e(t.szoveg)}</span></div></div>`).join("")}</div>` : `<div style="height:24px"></div>`}
     ${p.lepesek?.length ? `<h2>${e(p.lepesek_cim || "Hogyan?")}</h2><div class="lepesek">${p.lepesek.map((l, i) => `<div class="lepes"><i>${i + 1}</i><div><b>${e(l.cim)}</b><span>${e(l.szoveg)}</span></div></div>`).join("")}</div>` : ""}
     ${p.leiras ? `<p style="margin:0;font-size:17px">${e(p.leiras)}</p>` : ""}
     ${p.igen?.length ? `<h2>${e(p.igen_cim || "Mit hozhatsz?")}</h2><div class="igen">${p.igen.map((g) => `<div><h3>${e(g.csoport)}</h3><ul class="${(g.elemek||[]).length > 5 ? "k2" : ""}">${L(g.elemek)}</ul></div>`).join("")}</div>` : ""}
