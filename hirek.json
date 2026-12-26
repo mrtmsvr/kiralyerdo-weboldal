@@ -39,13 +39,13 @@
     },
     {
       "datum": "2026-11-26",
-      "datum_szoveg": "Folyamatban",
+      "datum_szoveg": "2026. november – december (lezárult)",
       "cim": "Szeretetdoboz-akció",
       "leiras": "Ismét gyűjtünk a Magyar Református Szeretetszolgálattal: tartós élelmiszer, tisztálkodószer.",
       "kep": "kepek/szeretetdoboz.jpg",
       "kep_pozicio": "0%",
       "link": "kepek/szeretetdoboz.pdf",
-      "megjelenik": false
+      "megjelenik": true
     },
     {
       "datum": "2026-11-07",
